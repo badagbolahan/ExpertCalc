@@ -1,0 +1,45 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Background with Gradient -->
+    <path android:pathData="M20,10 L80,10 A10,10 0 0 1 90,20 L90,80 A10,10 0 0 1 80,90 L20,90 A10,10 0 0 1 10,80 L10,20 A10,10 0 0 1 20,10 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="90"
+                android:endY="90"
+                android:startX="10"
+                android:startY="10"
+                android:type="linear">
+                <item android:color="#1A73E8" android:offset="0.0" />
+                <item android:color="#0D47A1" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Stylized Math Symbols forming an 'X' -->
+    <!-- Top Left to Bottom Right -->
+    <path
+        android:pathData="M30,30 L45,45 M55,55 L70,70"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="10"
+        android:strokeLineCap="round"/>
+
+    <!-- Top Right to Bottom Left -->
+    <path
+        android:pathData="M70,30 L55,45 M45,55 L30,70"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="10"
+        android:strokeLineCap="round"/>
+
+    <!-- Accent Dots (representing calculator buttons) -->
+    <path
+        android:pathData="M50,42 L50,58 M42,50 L58,50"
+        android:strokeColor="#8AB4F8"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"/>
+
+</vector>

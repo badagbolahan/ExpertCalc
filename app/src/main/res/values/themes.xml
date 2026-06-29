@@ -1,0 +1,52 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.ExpertCalc" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#1A73E8</item>
+    </style>
+
+    <style name="Theme.ExpertCalc" parent="Base.Theme.ExpertCalc" />
+
+    <style name="CalcButton" parent="Widget.Material3.Button">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">72dp</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:insetTop">4dp</item>
+        <item name="android:insetBottom">4dp</item>
+        <item name="android:insetLeft">4dp</item>
+        <item name="android:insetRight">4dp</item>
+        <item name="android:textSize">20sp</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Material3.MediumComponent</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="CalcButton.Digit">
+        <item name="android:textColor">@color/button_digit_text</item>
+        <item name="backgroundTint">@color/button_digit_bg</item>
+        <item name="strokeColor">#DADCE0</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="CalcButton.Op">
+        <item name="android:textColor">@color/button_op_text</item>
+        <item name="backgroundTint">@color/button_op_bg</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="CalcButton.Scientific">
+        <item name="android:textColor">@color/button_scientific_text</item>
+        <item name="backgroundTint">@color/button_scientific_bg</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="CalcButton.Equal">
+        <item name="android:textColor">@color/button_equal_text</item>
+        <item name="backgroundTint">@color/button_equal_bg</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">24sp</item>
+    </style>
+
+    <style name="CalcButton.Accent">
+        <item name="android:textColor">@color/button_accent_text</item>
+        <item name="backgroundTint">@color/button_accent_bg</item>
+    </style>
+</resources>
